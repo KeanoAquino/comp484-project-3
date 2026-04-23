@@ -56,7 +56,6 @@ function toggleStatus(e) {
 
     if (statusOutput.classList.contains("hidden")) {
         mainTitle.style.backgroundColor = "";
-        removeTimestamp();
     }
     else {
         mainTitle.style.backgroundColor = "yellow";
@@ -66,12 +65,8 @@ function toggleStatus(e) {
 
 function createTimestamp() {
     let spanTime = document.createElement("span");
-    spanTime.innerHTML = new Date().toLocaleTimeString();
+    spanTime.innerHTML = new Date().toLocaleTimeString() + " ";
     statusOutput.appendChild(spanTime);
-}
-
-function removeTimestamp() {
-    statusOutput.removeChild(statusOutput.lastElementChild);
 }
 
 /* ======================================= */
